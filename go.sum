@@ -25,14 +25,14 @@ github.com/alecthomas/kong v1.17.0 h1:f52BVWChYMDkMkCoqkEWRuFOk/K4B5LO7xIijeLJRd
 github.com/alecthomas/kong v1.17.0/go.mod h1:wrlbXem1CWqUV5Vbmss5ISYhsVPkBb1Yo7YKJghju2I=
 github.com/alecthomas/repr v0.5.2 h1:SU73FTI9D1P5UNtvseffFSGmdNci/O6RsqzeXJtP0Qs=
 github.com/alecthomas/repr v0.5.2/go.mod h1:Fr0507jx4eOXV7AlPV6AVZLYrLIuIeSOWtW57eE/O/4=
+github.com/anchore/ar v0.0.0-20261211142333-3987d8d4c456 h1:piU7l9A5zKfPhy+L+D7yGzZwPsqxlvvQUQO7pat2i3E=
+github.com/anchore/ar v0.0.0-20261211142333-3987d8d4c456/go.mod h1:9ZWJL99GnY+QIZpv4+2zdSpYXchNHQuEKT9JO3eJzxg=
 github.com/andybalholm/brotli v1.3.0 h1:IdkhjSe/+34U+fP7FSR2Q6Poj1hnHUa2GoWmzXJd6qY=
 github.com/andybalholm/brotli v1.3.0/go.mod h1:rzTDkvFWvIrjDXZHkuS16NPggd91W3kUSvPlQ1pLaKY=
 github.com/anmitsu/go-shlex v0.0.0-20200514113438-38f4b401e2be h1:9AeTilPcZAjCFIImctFaOjnTIavg87rW78vTPkQqLI8=
 github.com/anmitsu/go-shlex v0.0.0-20200514113438-38f4b401e2be/go.mod h1:ySMOLuWl6zY27l47sB3qLNK6tF2fkHG55UZxx8oIVo4=
 github.com/armon/go-socks5 v0.0.0-20160902184237-e75332964ef5 h1:0CwZNZbxp69SHPdPJAN/hZIm0C4OItdklCFmMRWYpio=
 github.com/armon/go-socks5 v0.0.0-20160902184237-e75332964ef5/go.mod h1:wHh0iHkYZB8zMSxRWpUBQtwG5a7fFgvEO+odwuTv2gs=
-github.com/blakesmith/ar v0.0.0-20190502131153-809d4375e1fb h1:m935MPodAbYS46DG4pJSv7WO+VECIWUQ7OJYSoTrMh4=
-github.com/blakesmith/ar v0.0.0-20190502131153-809d4375e1fb/go.mod h1:PkYb9DJNAwrSvRx5DYA+gUcOIgTGVMNkfSCbZM8cWpI=
 github.com/caarlos0/testfs v0.4.4 h1:3PHvzHi5Lt+g332CiShwS8ogTgS3HjrmzZxCm6JCDr8=
 github.com/caarlos0/testfs v0.4.4/go.mod h1:bRN55zgG4XCUVVHZCeU+/Tz1Q6AxEJOEJTliBy+1DMk=
 github.com/cavaliergopher/cpio v1.0.1 h1:KQFSeKmZhv0cr+kawA3a0xTQCU4QxXF1vhU7P7av2KM=
@@ -84,8 +84,8 @@ github.com/goreleaser/chglog v0.7.6 h1:WozEMsi9lYvWMt/xdLIBfGD+1URmrfvcbirrJEoLG
 github.com/goreleaser/chglog v0.7.6/go.mod h1:AsCjHBx7o4NWxhmHVenasAdcVe3+KwdoC/auV1J00jY=
 github.com/goreleaser/fileglob v1.4.1 h1:4/SXlDDzfKCorA28/S3aXd/6D8VHDZjGXGIttVSjxhU=
 github.com/goreleaser/fileglob v1.4.1/go.mod h1:1pbHx7hhmJIxNZvm6fi6WVrnP0tndq6p3ayWdLn1Yf8=
-github.com/goreleaser/nfpm/v2 v2.49.1 h1:icJ7tJZeuoHXXDwaTLRbKHo/r5Zo7at28PLy5DCiGPM=
-github.com/goreleaser/nfpm/v2 v2.49.1/go.mod h1:I+26IK2/h1VpS+t9j9FSX4oRdjN0oeE4CrwPMwCMx9c=
+github.com/goreleaser/nfpm/v2 v2.49.2 h1:I4IFqXfN6y2usW62TLJiqnhnMM0vI/BDNfkxveqjL6Y=
+github.com/goreleaser/nfpm/v2 v2.49.2/go.mod h1:ehxXeueWDjLEp7k4d9DlvDBuGPTzcUg93UF53eqAZYg=
 github.com/hexops/gotextdiff v1.0.3 h1:gitA9+qJrrTCsiCl7+kh75nPqQt1cx4ZkudSTLoUqJM=
 github.com/hexops/gotextdiff v1.0.3/go.mod h1:pSWU5MAI3yDq+fZBTazCSJysOMbxWL1BSow5/V2vxeg=
 github.com/huandu/xstrings v1.5.0 h1:2ag3IFq9ZDANvthTwTiqSSZLjDc+BedvHPAp5tJy2TI=
